@@ -1,0 +1,7 @@
+plugins { id 'com.android.application' }
+android {
+    namespace 'com.piv2sticknodes.app'
+    compileSdk 35
+    defaultConfig { applicationId 'com.stykanimate.androidport'; minSdk 26; targetSdk 34; versionCode 3; versionName '1.3.2-port3' }
+    compileOptions { sourceCompatibility JavaVersion.VERSION_1_8; targetCompatibility JavaVersion.VERSION_1_8 }
+}
